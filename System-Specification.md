@@ -1,5 +1,13 @@
 # Data Catalog
 
-# Crawler 
-## Fetcher
-* DNS cache in fetchers  
+# Crawler
+* Site Map
+* DNS Cache
+* Initial Seeds
+* Scheduler
+* Fetchers: Html, Image, Video download
+* Data Types
+
+### Crawler Configurations
+* Include Pattern/Domains
+* Exclude Pattern/Domains
