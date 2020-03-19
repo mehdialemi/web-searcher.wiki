@@ -8,9 +8,9 @@
 *  (D) For deleted contents, send delete info to Kafka
 
 3. Extract data from content and send structured document to Kafka (or NoSQL)
-*    (A) Meta-data: content-type, language
+*    (A) Meta-data: content-type, language, ...
 *    (C) Anchors: web pages, images, videos, ...
-*    (D) Main fields: title, keywords, H1, H2, H3, bullets,tables, paragraphs
+*    (D) Main fields: title, keywords, H1, H2, H3, bullets,tables, paragraphs, ...
 
 4. Identify document difference with its previous version
 *    (A) Field update
